@@ -1,0 +1,267 @@
+
+
+@media (max-width: 1090px) {
+.header-row {
+		column-gap: 30px;
+	}
+
+	.header-img {
+		border-radius: 40px;
+		max-width: 300px;
+	}
+
+		.header-title {
+			font-size: 42px;
+		}
+
+.header-text {
+font-size: 22px;
+margin: 0 0 20px 0;
+}
+
+ .portfolio-title {
+ font-size: 42px;
+}
+
+.contact-title {
+	font-size: 42px;
+}
+
+/* МЕБЕЛЬНЫЙ САЙТ */
+
+.inner-page-title {
+	font-size: 42px;
+}
+
+
+.inner-page-column {
+	display: flex;
+	flex-direction: column;
+	row-gap: 30px;
+}
+
+.inner-page-details {
+	row-gap: 20px;
+	font-size: 16px;
+}
+
+.inner-page-text {
+	row-gap: 20px;
+}
+
+.inner-page-link {
+	font-size: 14px;
+}
+
+.inner-page-backlink {
+	padding: 30px 240px;
+}
+
+
+/* Сайт туристического агентства */
+
+.gotravel-title {
+	font-size: 42px;
+}
+
+
+
+
+/* САЙТ ЖИЛОГО КОМПЛЕКСА */
+
+.lofthouse-title {
+	font-size: 42px;
+}
+
+}
+
+@media (max-width: 770px) {
+.header {
+		padding: 20px 0 40px;
+		border-bottom-right-radius: 60px;
+	}
+
+		.header-video {
+			border-bottom-right-radius: 60px;
+		}
+
+		.header-title {
+				font-size: 32px;
+			}
+
+			.header-text {
+font-size: 18px;
+}
+
+.header-img {
+	max-width: 100%;
+	opacity: 0.9;
+}
+
+.header-row {
+	flex-direction: column;
+	align-items: flex-start;
+	row-gap: 20px;
+	
+}
+
+.btn, .btn-outline {
+	padding: 0 15px;
+	height: 42px;
+}
+
+.header-btn {
+	column-gap: 10px;
+}
+
+
+/* PORTFOLIO 320*/
+
+.portfolio {
+	padding: 40px 0;
+}
+
+ .portfolio-title {
+ 	font-size: 28px;
+	margin-bottom: 30px;
+ }
+
+ .projects {
+ 	row-gap: 30px;
+ }
+
+ .portfolio-link a {
+ 	font-size: 16px;
+ }
+
+ .project-img {
+ 	margin-bottom: 20px;
+ 	border-radius: 14px;
+ }
+
+/* CONTACT 320*/
+
+.contact {
+	padding: 40px 0;
+	border-top-left-radius: 60px;
+}
+
+.contact-title {
+	font-size: 28px;
+	margin-bottom: 30px;
+}
+
+.messanger-link {
+	padding: 32px 36px;
+	border-radius: 12px;
+	font-size: 16px;
+}
+
+.messangers-row {
+	gap: 20px 30px;
+}
+
+/* FOOTER 320*/
+
+.footer-inner {
+	font-size: 12px;
+}
+
+
+
+/* МАГАЗИН МЕБЕЛИ 320 */
+
+.inner-page {
+	padding: 40px 0 20px;
+}
+
+.inner-page-column {
+	row-gap: 20px;
+}
+
+.inner-page-title {
+	font-size: 28px;
+}
+
+.inner-page-backlink {
+	padding: 20px 55px;
+	
+}
+
+
+/* САЙТ ТУРИСТИЧЕСКОГО АГЕНТСТВА 320*/
+
+.gotravel {
+	padding: 40px 0 20px;
+}
+
+.gotravel-column {
+	row-gap: 20px;
+}
+
+.gotravel-details {
+	row-gap: 20px;
+}
+
+.gotravel-title {
+	font-size: 28px;
+}
+
+.gotravel-text {
+	row-gap: 20px;
+}
+
+.gotravel-backlink {
+	padding: 20px 55px;
+}
+
+
+/* САЙТ ЖИЛОГО КОМПЛЕКСА 320*/
+
+.lofthouse {
+	padding: 40px 0 20px;
+}
+
+.lofthouse-column {
+	row-gap: 20px;
+}
+
+.lofthouse-details {
+	row-gap: 20px;
+}
+
+.lofthouse-title {
+	font-size: 28px;
+}
+
+.lofthouse-text {
+	row-gap: 20px;
+}
+
+.lofthouse-backlink {
+	padding: 20px 55px;
+}
+
+
+
+.poster-page {
+	padding: 40px 0 20px;
+}
+
+.poster-title {
+	font-size: 32px;
+}
+
+.poster-img {
+
+	margin-bottom: 20px;
+}
+
+.poster-backlink {
+	margin-bottom: 20px;
+}
+.poster-copyright {
+	font-size: 8px;
+}
+
+}
